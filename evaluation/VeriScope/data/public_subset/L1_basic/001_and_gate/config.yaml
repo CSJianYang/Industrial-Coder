@@ -1,0 +1,28 @@
+problem_id: "001"
+title: "AND Gate"
+level: 1
+category: "basic_gates"
+description: "Implement a 2-input AND gate"
+
+module_name: "and_gate"
+ports:
+  a:
+    direction: "input"
+    width: "1"
+  b:
+    direction: "input"
+    width: "1"
+  y:
+    direction: "output"
+    width: "1"
+
+testbench_file: "testbench.v"
+timeout_compile: 10
+timeout_simulate: 10
+
+require_synthesis: false
+check_waveform: false
+
+weight_functional: 1.0
+weight_synthesis: 0.0
+weight_resource: 0.0

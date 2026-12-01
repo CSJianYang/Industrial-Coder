@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "mode": "layout",
+    "problem_root": "data/public_subset",
+    "prediction_file": "examples/sample_predictions.json",
+    "bundle_count": 2,
+    "invalid_bundle_count": 0,
+    "prediction_count": 2,
+    "missing_prediction_count": 0,
+    "unmatched_prediction_count": 0,
+    "status": "ok"
+  },
+  "invalid_bundles": [],
+  "unmatched_predictions": [],
+  "problem_results": [
+    {
+      "problem_id": "001",
+      "bundle_id": "001_and_gate",
+      "level": 1,
+      "title": "AND Gate",
+      "has_prediction": true,
+      "missing_files": []
+    },
+    {
+      "problem_id": "015",
+      "bundle_id": "015_nand_gate",
+      "level": 1,
+      "title": "NAND Gate",
+      "has_prediction": true,
+      "missing_files": []
+    }
+  ]
+}

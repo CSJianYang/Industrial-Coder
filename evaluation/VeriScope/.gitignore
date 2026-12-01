@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+/outputs/
+/bundles/
+*.tar.gz
+.DS_Store

@@ -195,9 +195,9 @@ model_name = "Multilingual-Multimodal-NLP/IndustrialCoder-32B-GPTQ-INT4"
 
 | Domain | Benchmarks |
 |---|---|
-| Chip Design | VeriScope, VeriRepair, RealBench, ArchXBench |
+| Chip Design | [VeriScope](./evaluation/VeriScope/), VeriRepair, RealBench, ArchXBench |
 | GPU Optimization | KernelBench, TritonBench |
-| Code Optimization | EmbedCGen, SuperCoder |
+| Code Optimization | [EmbedCGen](./evaluation/EmbedCGen/), SuperCoder |
 | 3D Modeling | CAD-Coder |
 
 ---
@@ -329,5 +329,12 @@ The citations are listed below:
   },
   journal={arXiv preprint arXiv:2603.16790},
   year={2026}
+}
+@inproceedings{zhang2026veriscope,
+  title={{VeriScope}: Measuring Verification-Ready {Verilog} Artifacts},
+  author={Wei Zhang and Jian Yang and Jiajun Wu and Junhang Cheng and Chufan He and Yihang Lou and Xianglong Liu},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track},
+  year={2026},
+  url={https://openreview.net/forum?id=sH1tih031m}
 }
 ```
