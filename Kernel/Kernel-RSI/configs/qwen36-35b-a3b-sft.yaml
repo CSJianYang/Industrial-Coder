@@ -1,0 +1,69 @@
+model_family: Qwen3.6-35B-A3B
+topology:
+  nodes: 4
+  gpus_per_node: 8
+steps: 500
+trainer:
+  model_type: qwen3_5_moe
+  template: qwen3_5
+  split_dataset_ratio: 0
+  add_version: false
+  check_model: false
+  tuner_type: full
+  torch_dtype: bfloat16
+  enable_thinking: true
+  preserve_thinking: true
+  loss_scale: default
+  strict: true
+  # Swift CLI delete maps to template raise; strict mmap packing never filters rows.
+  truncation_strategy: delete
+  freeze_vit: true
+  freeze_aligner: true
+  max_length: 262144
+  tensor_model_parallel_size: 2
+  pipeline_model_parallel_size: 2
+  context_parallel_size: 4
+  sequence_parallel: true
+  # Keep headroom for the optimizer collective on H200 with 262k-token packs.
+  micro_batch_size: 1
+  global_batch_size: 16
+  packing: true
+  recompute_granularity: full
+  recompute_method: uniform
+  recompute_num_layers: 1
+  use_distributed_optimizer: true
+  gradient_accumulation_fusion: false
+  attention_backend: flash
+  cross_entropy_loss_fusion: true
+  cross_entropy_fusion_impl: te
+  lr: 1.0e-05
+  min_lr: 1.0e-06
+  lr_decay_style: cosine
+  lr_warmup_fraction: 0.03
+  weight_decay: 0.1
+  clip_grad: 1.0
+  dataset_num_proc: 1
+  dataloader_num_workers: 0
+  seed: 42
+  save_safetensors: true
+  no_save_optim: false
+  no_save_rng: false
+  save_steps: 50
+  eval_iters: 0
+  logging_steps: 1
+  save_total_limit: 4
+  nccl_comm_warmup: true
+  report_to: tensorboard
+  optimizer: adam
+  adam_beta1: 0.9
+  adam_beta2: 0.95
+  adam_eps: 1.0e-08
+  train_dataloader_shuffle: true
+  expert_model_parallel_size: 8
+  expert_tensor_parallel_size: 1
+  moe_token_dispatcher_type: alltoall
+  moe_grouped_gemm: true
+  moe_permute_fusion: true
+  moe_router_load_balancing_type: aux_loss
+  moe_aux_loss_coeff: 0.001
+  ddp_timeout: 1800
