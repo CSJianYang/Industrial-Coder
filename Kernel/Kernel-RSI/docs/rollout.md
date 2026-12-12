@@ -62,7 +62,10 @@ Add `--check` to validate the staged Harbor configuration and session binding
 without starting a trial. Use a fresh session and output directory for each
 attempt. The published task package supports collection with the GPU service's
 MCP feedback. Harbor's final verifier is disabled because final scoring needs
-its own evaluator and evaluation inputs.
+the separately run evaluator and evaluation inputs. The complete local seed
+evaluator, baselines and dev/heldout cases are now available in the
+[evaluation supplement](evaluation.md). This supplies local scoring; it does
+not automatically connect scoring to Harbor's session/verifier lifecycle.
 
 Raw agent artifacts are under `OUTPUT/harbor/<trial>/agent/`, including
 `trajectory.json` when Claude Code emits an ATIF trace. Harbor retains failed

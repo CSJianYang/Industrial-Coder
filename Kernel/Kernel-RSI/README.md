@@ -6,6 +6,7 @@ and Qwen3.6-35B-A3B training.
 | Resource | Contents |
 | --- | --- |
 | [Dataset](https://huggingface.co/datasets/Multilingual-Multimodal-NLP/Kernel-RSI) | 20,216 seed rollouts and 3,878 task instances, CC BY 4.0 |
+| [Seed evaluation](docs/evaluation.md) | Baselines, dev/heldout inputs, correctness tests and evaluator for all 3,878 instances |
 | [Alpha model](https://huggingface.co/Multilingual-Multimodal-NLP/Kernel-RSI-35B-A3B-Alpha) | Step-500 checkpoint trained on official-test-set teacher trajectories |
 | [Collection](https://huggingface.co/collections/Multilingual-Multimodal-NLP/kernel-rsi-6b18ed1b329e0d1964614547) | Dataset and model |
 
@@ -72,9 +73,10 @@ strictly greater than 2.0. `--limit 64` provides a small trial conversion.
 ## Collect new trajectories
 
 Each task provides an instruction, task TOML and Harbor solver Dockerfile.
-Live collection requires a compatible external GPU evaluator and a session
-configuration. Reference implementations, hidden evaluation inputs and the
-production evaluator service are not included in this release.
+Reference implementations, dev/heldout inputs and the standalone GPU evaluator
+are available in the [evaluation supplement](docs/evaluation.md). Live agent
+collection additionally requires a compatible session/MCP service and session
+configuration; the standalone supplement does not deploy that service.
 
 ```bash
 python -m pip install 'harbor==0.28.0'
