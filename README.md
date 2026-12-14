@@ -200,6 +200,12 @@ model_name = "Multilingual-Multimodal-NLP/IndustrialCoder-32B-GPTQ-INT4"
 | Code Optimization | [EmbedCGen](./evaluation/EmbedCGen/), SuperCoder |
 | 3D Modeling | CAD-Coder |
 
+### Additional Domain Suites
+
+| Domain | Directory | Upstream / Resources |
+|---|---|---|
+| PLC / Industrial Automation | [`PLC-Coder/`](./PLC-Coder/) | [Upstream (`zwpride/PLC-Bench`)](https://github.com/zwpride/PLC-Bench) · [🤗 Collection](https://huggingface.co/collections/Multilingual-Multimodal-NLP/plc-bench-6b1e82e9279c29b5f1b10a88) · [🤗 Dataset](https://huggingface.co/datasets/Multilingual-Multimodal-NLP/PLC-Bench) |
+
 ---
 
 ## Disclaimer

@@ -1,0 +1,16 @@
+family,PLC-SFT,PLC-RL,PLC-OPD,PLC-RL-OPD
+airlock_sequence,0.0,0.0,0.0,0.0
+arbiter,2.857143,5.714286,1.428571,0.0
+batch_lid,0.0,0.0,0.0,0.0
+bounded_retry,4.285714,2.857143,7.142857,7.142857
+config_commit,8.571429,7.142857,2.857143,18.571429
+conveyor_ack,0.0,0.0,0.0,0.0
+dual_axis_homing,0.0,0.0,0.0,0.0
+fifo,1.666667,0.0,0.0,0.0
+guarded_restart,0.0,0.0,0.0,1.428571
+production_quota,21.25,17.5,8.75,13.75
+pump_failover,0.0,1.428571,0.0,10.0
+recipe,0.0,0.0,0.0,0.0
+redundant_measurement,1.25,3.75,0.0,0.0
+tagged_transaction,0.0,1.25,0.0,0.0
+thermal_cooldown,0.0,2.857143,0.0,2.857143

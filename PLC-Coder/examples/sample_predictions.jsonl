@@ -1,0 +1,2 @@
+{"id": "plc_eval_latch", "code": "FUNCTION_BLOCK DUT\nVAR_INPUT\n Start: BOOL;\n Reset: BOOL;\nEND_VAR\nVAR_OUTPUT\n Q: BOOL;\nEND_VAR\nIF Reset THEN Q := FALSE; ELSIF Start THEN Q := TRUE; END_IF;\nEND_FUNCTION_BLOCK\n"}
+{"id": "plc_eval_edge", "code": "FUNCTION_BLOCK EdgeDetector\nVAR_INPUT\n Signal: BOOL;\n Reset: BOOL;\nEND_VAR\nVAR_OUTPUT\n Q: BOOL;\nEND_VAR\nVAR\n Previous: BOOL;\nEND_VAR\nQ := Signal AND NOT Previous AND NOT Reset; Previous := Signal;\nEND_FUNCTION_BLOCK\n"}

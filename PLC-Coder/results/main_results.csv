@@ -1,0 +1,5 @@
+model,hf_repo_id,comp_tasks,comp_mean_score,comp_compile_pass,comp_all_pass,challenge_tasks,challenge_mean_score,challenge_compile_pass,challenge_all_pass,pooled_behavior_score
+PLC-SFT,Multilingual-Multimodal-NLP/PLC-SFT,1000,66.802173,756,630,150,2.65873,43,0,58.435637
+PLC-RL,Multilingual-Multimodal-NLP/PLC-RL,1000,90.988312,953,890,150,2.833333,48,0,79.489836
+PLC-OPD,Multilingual-Multimodal-NLP/PLC-OPD,1000,84.140503,908,809,150,1.345238,54,0,73.341121
+PLC-RL-OPD,Multilingual-Multimodal-NLP/PLC-RL-OPD,1000,86.236364,918,843,150,3.583333,50,1,75.455534
